@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 03:52:08</sys_created_on>
+        <sys_id>1aa31848c3cddb1078d35fd1b40131bc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1106311_access_0_employee_details.x_1106311_access_0.employee_details_user</sys_name>
+        <sys_package display_value="Access Control App" source="x_1106311_access_0">4a3984c4c38ddb1078d35fd1b40131f3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Access Control App">4a3984c4c38ddb1078d35fd1b40131f3</sys_scope>
+        <sys_security_acl display_value="x_1106311_access_0_employee_details">9aa31848c3cddb1078d35fd1b40131b5</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_1aa31848c3cddb1078d35fd1b40131bc</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 03:52:08</sys_updated_on>
+        <sys_user_role display_value="x_1106311_access_0.employee_details_user" name="x_1106311_access_0.employee_details_user">86a31848c3cddb1078d35fd1b401315a</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="EmploYee Details">02a31848c3cddb1078d35fd1b4013167</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <karuna_route/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>Employee Details</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_1106311_access_0_employee_details</name>
+        <order/>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>x_1106311_access_0.employee_details_user</roles>
+        <route/>
+        <screen/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 03:52:08</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>42a31848c3cddb1078d35fd1b401316c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Employee Details</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Access Control App" source="x_1106311_access_0">4a3984c4c38ddb1078d35fd1b40131f3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Access Control App">4a3984c4c38ddb1078d35fd1b40131f3</sys_scope>
+        <sys_update_name>sys_app_module_42a31848c3cddb1078d35fd1b401316c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 03:52:08</sys_updated_on>
+        <timeline_page/>
+        <title>Employee Details</title>
+        <uncancelable>false</uncancelable>
+        <ux_list/>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+</record_update>
