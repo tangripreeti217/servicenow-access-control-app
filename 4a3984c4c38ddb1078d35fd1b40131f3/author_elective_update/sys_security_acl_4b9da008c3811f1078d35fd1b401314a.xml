@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="DELETE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>true</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description>Allow create for records in x_1106311_access_0_employee_details, for users with role x_1106311_access_0.Helpdesk Role, and if the ACL script returns true.</description>
+        <local_or_existing>Existing</local_or_existing>
+        <name>x_1106311_access_0_employee_details</name>
+        <operation display_value="create">create</operation>
+        <script><![CDATA[//answer is variable gives True and false
+answer = (gs.getUserID() == current.name);
+]]></script>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 05:48:52</sys_created_on>
+        <sys_id>4b9da008c3811f1078d35fd1b401314a</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>x_1106311_access_0_employee_details</sys_name>
+        <sys_package display_value="Access Control App" source="x_1106311_access_0">4a3984c4c38ddb1078d35fd1b40131f3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Access Control App">4a3984c4c38ddb1078d35fd1b40131f3</sys_scope>
+        <sys_update_name>sys_security_acl_4b9da008c3811f1078d35fd1b401314a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 05:55:54</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Access Control App">4a3984c4c38ddb1078d35fd1b40131f3</application>
+        <file_path/>
+        <instance_id>996adcef3ba20350872712c5e4e45a58</instance_id>
+        <instance_name>dev443030</instance_name>
+        <name>sys_security_acl_4b9da008c3811f1078d35fd1b401314a</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_security_acl"&gt;&lt;sys_security_acl action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;admin_overrides&gt;true&lt;/admin_overrides&gt;&lt;advanced&gt;true&lt;/advanced&gt;&lt;applies_to/&gt;&lt;condition/&gt;&lt;controlled_by_refs/&gt;&lt;decision_type&gt;allow&lt;/decision_type&gt;&lt;description&gt;Allow create for records in x_1106311_access_0_employee_details, for users with role x_1106311_access_0.Helpdesk Role, and if the ACL script returns true.&lt;/description&gt;&lt;local_or_existing&gt;Existing&lt;/local_or_existing&gt;&lt;name&gt;x_1106311_access_0_employee_details&lt;/name&gt;&lt;operation display_value="create"&gt;create&lt;/operation&gt;&lt;script&gt;&lt;![CDATA[//answer is variable gives True and false
+answer = (gs.getUserID() == current.name);
+]]&gt;&lt;/script&gt;&lt;security_attribute/&gt;&lt;sys_class_name&gt;sys_security_acl&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-04 05:48:52&lt;/sys_created_on&gt;&lt;sys_id&gt;4b9da008c3811f1078d35fd1b401314a&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_name&gt;x_1106311_access_0_employee_details&lt;/sys_name&gt;&lt;sys_package display_value="Access Control App" source="x_1106311_access_0"&gt;4a3984c4c38ddb1078d35fd1b40131f3&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Access Control App"&gt;4a3984c4c38ddb1078d35fd1b40131f3&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_security_acl_4b9da008c3811f1078d35fd1b401314a&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-04 05:55:54&lt;/sys_updated_on&gt;&lt;type display_value="record"&gt;record&lt;/type&gt;&lt;/sys_security_acl&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1079615902</payload_hash>
+        <record_name>x_1106311_access_0_employee_details</record_name>
+        <reverted_from/>
+        <source>063984c4c38ddb1078d35fd1b40131f7</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 05:55:55</sys_created_on>
+        <sys_id>1bff240cc3811f1078d35fd1b401314d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a23f9f9e9a0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 05:55:55</sys_updated_on>
+        <type>Access Control</type>
+        <update_guid>1bff240cbf811f1016c6617a71f0994c</update_guid>
+        <update_guid_history>1bff240cbf811f1016c6617a71f0994c:-1079615902,986ea4489e811f10273c68769c93e1bd:1982631250</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-04 07:21:26</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl">sys_security_acl</sys_db_object>
+        <sys_id>0cb1875cf77f491883f0974b5ad15e84</sys_id>
+        <sys_metadata>4b9da008c3811f1078d35fd1b401314a</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1106311_access_0_employee_details</sys_name>
+        <sys_package display_value="Access Control App" source="x_1106311_access_0">4a3984c4c38ddb1078d35fd1b40131f3</sys_package>
+        <sys_parent display_value="x_1106311_access_0_employee_details">dea31848c3cddb1078d35fd1b40131d7</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Access Control App">4a3984c4c38ddb1078d35fd1b40131f3</sys_scope>
+        <sys_scope_delete display_value="">25b17355df304a809f0bf54320642400</sys_scope_delete>
+        <sys_update_name>sys_security_acl_4b9da008c3811f1078d35fd1b401314a</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_4b9da008c3811f1078d35fd1b401314a">1bff240cc3811f1078d35fd1b401314d</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 07:21:26</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

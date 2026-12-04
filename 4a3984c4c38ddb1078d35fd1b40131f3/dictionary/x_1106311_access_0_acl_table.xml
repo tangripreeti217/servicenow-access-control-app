@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="70ed44ccc38ddb1078d35fd1b4013169" label="ACL Table" max_length="40" name="x_1106311_access_0_acl_table" type="collection">
+        <element label="Name" max_length="40" name="name" type="string"/>
+        <element label="Email" max_length="40" name="email" type="string"/>
+    </element>
+</database>
